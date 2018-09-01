@@ -26,10 +26,6 @@ _says hi!_
 # person
 _Uses the randomuser.api to generate random info about an unreal person._
 
-# purge [#]
-**Requires DirectorRole, or AdministratorRole, or ModeratorRole**
-_Deletes [#] number of past messages sent in the current channel._
-
 # 8ball [question]
 _Answers your question according to the magic of the 8ball._
 
