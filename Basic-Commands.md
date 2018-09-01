@@ -14,8 +14,8 @@ Replaces configuration <property> with new value <value>. Property much match ex
 **Requires server owner status**
 Resets all properties of config to default values. Bot will not function without these values set.
 
-# getroleid <name>
-_Attempts to find role and send it's id given it's name <name>._
+# getroleid >name
+_Attempts to find role and send it's id given it's name >name._
 
 # getroleids
 _Retrieves each ID for each corresponding role in the server._
@@ -30,8 +30,8 @@ _Uses the randomuser.api to generate random info about an unreal person._
 **Requires DirectorRole, or AdministratorRole, or ModeratorRole**
 _Deletes <#> number of past messages sent in the current channel._
 
-# 8ball <question>
+# 8ball >question
 _Answers your question according to the magic of the 8ball._
 
-# echo <message>
+# echo >message
 _Echos your message in a classic embed_
