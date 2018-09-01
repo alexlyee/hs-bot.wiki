@@ -4,7 +4,7 @@ _Not complete_
 # schoolsettings
 _Allows for modification of guild config file._
 
-## usage:
+> usage:
 ### schoolsettings View
 Echos configuration.
 ### schoolsettings Modify <property>=<value>
