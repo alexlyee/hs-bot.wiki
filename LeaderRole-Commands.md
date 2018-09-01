@@ -17,8 +17,14 @@ This command will create a role for each hour named by the: "hour, teacher, subj
 The purpose of subjects is to bring all classes together from one subject to one place and to enable visitors to use the subject role to join the conversation.
 
 ### Class Subject.Add [name]
+_Adds a subject to the school with name [name]._
+
+Contains a reference ID, name, voice channel, text channel, and role.
 
 ### Class Subject.Remove [name]
+_Removes a subject with name [name]._
 
 ### Class Subject.Display
+_Returns each subject in school with their corresponding information._
+
 
