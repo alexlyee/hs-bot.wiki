@@ -2,7 +2,7 @@
 
 # Group [GroupType]
 _Generates groups attached to the `School`._
-_Below are the different GroupTypes and their corresponding syntax.
+_Below are the different GroupTypes and their corresponding syntax._
 
 ## Class [name] [teacher] [hours] [subject]
 _If the given name, teacher, hours, or subject include spaces wrap them in quotations._
