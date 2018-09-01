@@ -2,4 +2,4 @@
 
 This bot is designed to assist guilds for High Schools.
 
-> Look to the right for the command pages!
+**Look to the right for the command pages!**
