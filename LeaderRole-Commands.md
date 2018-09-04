@@ -30,4 +30,13 @@ _Removes a subject with name [name]._
 ### Class Subject.Display
 _Returns each subject in school with their corresponding information._
 
+### Class Teacher.Add [name]
+_Adds a teacher to the school with name [name]._
 
+Contains a reference ID, and name.
+
+### Class Teacher.Remove [name]
+_Removes a teacher with name [name]._
+
+### Class Teacher.Display
+_Returns each teacher in the school with their corresponding information._
