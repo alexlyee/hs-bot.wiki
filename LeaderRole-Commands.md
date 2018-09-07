@@ -40,3 +40,14 @@ _Removes a teacher with name [name]._
 
 ### Class Teacher.Display
 _Returns each teacher in the school with their corresponding information._
+
+### Class Hour.Add [title]
+_Adds an hour to the school with title [title]._
+
+Contains a reference ID, and title.
+
+### Class Hour.Remove [title]
+_Removes a hour with title [title]._
+
+### Class Hour.Display
+_Returns each hour in the school with their corresponding information._
