@@ -2,7 +2,7 @@
 _Directs a user to this wiki._
 
 # schoolsettings
-_Allows for modification of guild config file._
+_Allows for viewing and modification of guild config file._
 
 > usage:
 ### schoolsettings View
