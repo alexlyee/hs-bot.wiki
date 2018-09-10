@@ -1,5 +1,5 @@
 # Help
-_Not complete_
+_Directs a user to this wiki._
 
 # schoolsettings
 _Allows for modification of guild config file._
