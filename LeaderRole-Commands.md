@@ -4,9 +4,8 @@
 _Generates groups attached to the `School`._
 _Below are the different GroupTypes and their corresponding syntax._
 
-## Class [name] [teacher] [hours] [subject]
-_If the given name, teacher, hours, or subject include spaces wrap them in quotations._
-_Hours is a comma-separated list._
+## Class New
+_Takes you through the process of creating a new class!_
 
 **With a subject**
 This command will create a role for each hour named by the: "hour, teacher, subject". This role will be attached to the existing subject channels.
