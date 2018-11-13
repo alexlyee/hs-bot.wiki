@@ -27,7 +27,7 @@ _says hi!_
 _Uses the randomuser.api to generate random info about an unreal person._
 
 # 8ball [question]
-_Answers your question according to the magic of the 8ball._
+_Contacts the magical 8ball for advice._
 
 # echo [message]
 _Echos your message [message] in a classic embed_
