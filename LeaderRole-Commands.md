@@ -23,11 +23,12 @@ Note: This does not create hours, teachers, or subjects of the school. They must
 Note: The teacher, hour (or hours), and possibly subject **must** match with a corresponding teacher, hour, and subject in the school.
 
 The purpose of subjects is to bring all classes together from one subject to one place and to enable visitors to use the subject role to join the conversation.
+Contains a reference ID, name, teacher, hour(s), role(s), and possible text channel.
 
 ### Class Subject.Add [name]
 _Adds a subject to the school with name [name]._
 
-Contains a reference ID, name, voice channel, text channel, and role.
+Contains a reference ID, name, possible voice channel, text channel, and role.
 
 ### Class Subject.Remove [name]
 _Removes a subject with name [name]._
