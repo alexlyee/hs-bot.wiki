@@ -4,7 +4,8 @@
 _Generates groups attached to the `School`._
 _Below are the different GroupTypes and their corresponding syntax._
 
-Example command: > !group Class Subject.Add History
+Example command: 
+> !group Class Subject.Add History
 
 ## Class New [Class]
 _Takes you through the process of creating a new class!_
