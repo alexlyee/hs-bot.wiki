@@ -7,6 +7,8 @@ _Below are the different GroupTypes and their corresponding syntax._
 ## Class New
 _Takes you through the process of creating a new class!_
 
+_NOTE CLASSES CANNOT BE EDITED OR DELETED RN._
+
 **With a subject**
 This command will create a role for each hour named by the: "hour, teacher, subject". This role will be attached to the existing subject channels.
 
@@ -26,7 +28,7 @@ Contains a reference ID, name, voice channel, text channel, and role.
 ### Class Subject.Remove [name]
 _Removes a subject with name [name]._
 
-### Class Subject.Display
+### Class Subjects
 _Returns each subject in school with their corresponding information._
 
 ### Class Teacher.Add [name]
@@ -37,7 +39,7 @@ Contains a reference ID, and name.
 ### Class Teacher.Remove [name]
 _Removes a teacher with name [name]._
 
-### Class Teacher.Display
+### Class Teachers
 _Returns each teacher in the school with their corresponding information._
 
 ### Class Hour.Add [title]
@@ -48,5 +50,5 @@ Contains a reference ID, and title.
 ### Class Hour.Remove [title]
 _Removes a hour with title [title]._
 
-### Class Hour.Display
+### Class Hours
 _Returns each hour in the school with their corresponding information._
